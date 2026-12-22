@@ -10,7 +10,7 @@
 [![QualityKoder](https://img.shields.io/badge/Blog-QualityKoder-0F766E?style=for-the-badge)](https://qualitykoder.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/imsiddharth)
 
-*Space shooter animation powered by [gh-space-shooter](https://github.com/czl9707/gh-space-shooter).*
+
 
 </div>
 
