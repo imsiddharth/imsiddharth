@@ -38,7 +38,7 @@ jobs:
         run: python scripts/enhance_contributions.py
 
       - name: Render enhanced space shooter
-        run: gh-space-shooter --raw-input enhanced_contributions.json --output game.gif --strategy random --fps 40
+        run: gh-space-shooter imsiddharth --raw-input enhanced_contributions.json --output game.gif --strategy random --fps 40
 
       - name: Commit animation
         run: |
