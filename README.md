@@ -1,15 +1,23 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Siddharth%20Pandey&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Engineering%20Leadership%20%7C%20Quality%20%7C%20Platform%20%7C%20AI&descSize=16&descAlignY=58" alt="Siddharth Pandey profile banner" />
 
-  **Building reliable engineering organisations, scalable platforms, and AI-enabled quality systems.**
+<img src="game.gif" alt="Siddharth's GitHub contribution graph space shooter" width="100%" />
 
-  <a href="https://linkedin.com/in/imsiddharth"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/imsiddharth"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+### Engineering Leader | Quality Engineering | Platform Engineering | AI & GenAI
+
+**Building reliable engineering organisations, scalable platforms, and AI-enabled quality systems.**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/imsiddharth)
+[![QualityKoder](https://img.shields.io/badge/Blog-QualityKoder-0F766E?style=for-the-badge)](https://qualitykoder.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/imsiddharth)
+
+*Space shooter animation powered by [gh-space-shooter](https://github.com/czl9707/gh-space-shooter).*
+
 </div>
 
 ---
 
 ## About
+
 
 I’m an engineering leader working across **Quality Engineering, Platform Engineering, DevOps, Performance Engineering, and AI-enabled software delivery**. I enjoy building teams and engineering systems that help organisations move faster without compromising reliability.
 
@@ -84,6 +92,14 @@ My experience spans enterprise SaaS, airline technology, education technology, a
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square)
 ![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square)
+
+## Writing & Blog
+
+I share practical engineering knowledge, tutorials, and perspectives on **software quality, test automation, performance engineering, DevOps, system design, and AI-driven quality engineering**.
+
+Visit **[QualityKoder.com](https://qualitykoder.com/)** for articles, guides, and hands-on learning resources.
+
+---
 
 ## Selected work & learning
 
