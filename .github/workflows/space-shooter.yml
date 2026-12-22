@@ -1,0 +1,32 @@
+name: Update GitHub Space Shooter
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - README.md
+      - .github/workflows/space-shooter.yml
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate-space-shooter:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 2
+
+      - name: Generate contribution graph space shooter
+        uses: czl9707/gh-space-shooter@v2
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: imsiddharth
+          output-path: game.gif
+          strategy: random
